@@ -236,6 +236,7 @@ server.registerTool(
       openWorldHint: true,
     },
     inputSchema: {
+      company_domains: z.array(z.string()).optional().describe("Optional. A list of bare company domains, one per line, for example stripe.com. Each domain becomes its own row, so a list of 500 is one run and one start charge instead of 500. Per company fields above (name, handle, ids) apply only to the single Company Domain row, never to the list."),
       company_domain: z.string()
         .optional()
         .describe("Bare company domain, for example stripe.com. This is the only required input and it is the join key for every other actor in the fleet."),
@@ -263,11 +264,12 @@ server.registerTool(
       max_charge_usd: MAX_CHARGE_USD,
     },
   },
-  async ({ company_domain, company_name, sources, includeTrend, minRank, cloudflareApiToken, cruxApiKey, skipCache, max_charge_usd }) => {
+  async ({ company_domain, company_name, sources, includeTrend, minRank, cloudflareApiToken, cruxApiKey, skipCache, max_charge_usd, company_domains }) => {
     return runActor(
       "GnOFUzlNVIoXgeJjH",
       "Website Traffic Rank Estimator",
       compact({
+        company_domains,
         company_domain,
         company_name,
         sources,
