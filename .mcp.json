@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-website-traffic-rank-estimator"
+        "@mambalabsdev/mcp-website-traffic-rank-estimator@1.2.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
