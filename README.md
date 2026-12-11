@@ -80,7 +80,7 @@ Get your token at https://console.apify.com/account/integrations, paste it in, a
 
 ## Output
 
-The tool returns the actor's flat JSON row for the company, with 20 snake_case fields and no nested objects. `tranco_rank` comes with `tranco_rank_date`, because a rank without a date has no shelf life. `rank_band` gives an honest band rather than false precision, `rank_trend` is a word, and `radar_status` and `crux_status` say whether those sources ran. See the Apify Store page for the full output schema.
+The tool returns the actor's flat JSON row for the company, with 28 snake_case fields and no nested objects. `tranco_rank` comes with `tranco_rank_date`, because a rank without a date has no shelf life. `rank_band` gives an honest band rather than false precision, `rank_trend` is a word, `best_rank_40d` and `worst_rank_40d` give the rank range over the same window, and `radar_status` and `crux_status` say whether those sources ran. See the Apify Store page for the full output schema.
 
 ## Example output
 
