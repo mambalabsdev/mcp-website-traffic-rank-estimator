@@ -6,6 +6,8 @@
 
 An MCP server that returns a research grade Tranco popularity rank and trend for any company domain. It wraps the Mamba Labs Website Traffic Rank Estimator actor on Apify and returns a Clay-ready flat JSON row to any MCP client.
 
+![Website Traffic Rank Estimator output sample](docs/screenshots/website-traffic-rank-estimator.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
