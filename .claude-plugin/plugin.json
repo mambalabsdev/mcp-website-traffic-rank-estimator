@@ -1,7 +1,7 @@
 {
   "name": "mamba-website-traffic-rank-estimator",
   "displayName": "Website Traffic Rank Estimator",
-  "version": "1.2.2",
+  "version": "1.2.4",
   "description": "MCP server for the Mamba Labs Website Traffic Rank Estimator actor on Apify. Get a research grade Tranco popularity rank and trend for any company domain.",
   "author": {
     "name": "Mamba Labs",
@@ -38,7 +38,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-website-traffic-rank-estimator@1.2.2"
+        "@mambalabsdev/mcp-website-traffic-rank-estimator@1.2.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
